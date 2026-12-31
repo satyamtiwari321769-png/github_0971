@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Product Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border: 1px solid #333333;
+            padding: 15px;
+        }
+
+        .header {
+            background-color: #2c3e50;
+            color: #ffffff;
+            text-align: center;
+            padding: 12px 0;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .product-card {
+            width: 300px;
+            margin: 0 auto 20px auto;
+            border: 1px solid #dddddd;
+            padding: 15px;
+            background-color: #ffffff;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        .product-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #222222;
+            margin: 0 0 6px 0;
+        }
+
+        .product-description {
+            font-size: 12px;
+            color: #666666;
+            margin: 0 0 10px 0;
+            line-height: 1.4;
+        }
+
+        .price-section {
+            margin-bottom: 15px;
+        }
+
+        .current-price {
+            font-size: 15px;
+            font-weight: bold;
+            color: #2e7d32;
+            margin-right: 8px;
+        }
+
+        .original-price {
+            font-size: 13px;
+            color: #888888;
+            text-decoration: line-through;
+        }
+
+        .add-to-cart-btn {
+            width: 100%;
+            background-color: #1976d2;
+            color: #ffffff;
+            border: none;
+            padding: 10px;
+            font-size: 14px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: #1565c0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">ShopEasy</div>
+
+        <div class="product-card">
+            <!-- Replace 'tshirt.png' with your actual image file path -->
+            <img src="data:image/jpeg;base64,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" alt="Classic Cotton T-Shirt" class="product-image">
+            
+            <h2 class="product-title">Classic Cotton T-Shirt</h2>
+            <p class="product-description">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+            
+            <div class="price-section">
+                <span class="current-price">₹799</span>
+                <span class="original-price">₹1,199</span>
+            </div>
+
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+    </div>
+
+</body>
+</html>
